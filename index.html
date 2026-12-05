@@ -1,165 +1,188 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Raineir S. Ellevera - IT Student Portfolio">
-    <title>Raineir Ellevera | IT Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="The portfolio of Raineir S. Ellevera, an IT student, artist, and motorsport enthusiast.">
+  <title>Raineir Ellevera | IT Student</title>
+  <link rel="preload" as="image" href="projects/images/bmwm3.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
 <body>
-    <header class="site-header" id="top">
-        <nav class="nav container" aria-label="Primary navigation">
-            <a class="brand" href="#top" aria-label="Go to home">
-                <span class="brand-mark">RE</span>
-                <span>Raineir Ellevera</span>
-            </a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
-                <span></span><span></span><span></span>
-            </button>
-            <div class="nav-links" id="nav-links">
-                <a class="active" href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#activities">Activities</a>
-                <a href="#skills">Skills</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
-    </header>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Raineir Ellevera, home">
+      <span class="wordmark-mark">R</span>
+      <span>RAINEIR ELLEVERA<span class="wordmark-subtitle">IT STUDENT</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+      <span class="sr-only">Toggle navigation</span>
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#work">Activities <span class="nav-count">13</span></a>
+      <a href="#skills">Skills</a>
+      <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">+</span></a>
+    </nav>
+  </header>
 
-    <main>
-        <section class="hero" id="home">
-            <div class="hero-grid container">
-                <div class="hero-copy">
-                    <p class="eyebrow"><span></span> IT Student &amp; Creative Builder</p>
-                    <h1>Turning ideas into <em>working experiences.</em></h1>
-                    <p class="hero-text">I am Raineir S. Ellevera, an IT student interested in web development, Java applications, user interfaces, and practical software solutions.</p>
-                    <div class="hero-actions">
-                        <a class="button button-primary" href="#activities">Explore activities <span aria-hidden="true">↗</span></a>
-                        <a class="button button-secondary" href="#about">About me</a>
-                    </div>
-                    <div class="hero-meta">
-                        <div><strong>13</strong><span>Activities</span></div>
-                        <div><strong>Web + Java</strong><span>Core interests</span></div>
-                        <div><strong>USTP</strong><span>Student portfolio</span></div>
-                    </div>
-                </div>
-                <div class="hero-art" aria-label="Developer workstation illustration">
-                    <div class="code-window">
-                        <div class="window-bar"><i></i><i></i><i></i><span>portfolio.js</span></div>
-                        <div class="code-body">
-                            <p><span>01</span><b>const</b> student = {</p>
-                            <p><span>02</span>&nbsp;&nbsp;name: <em>"Raineir"</em>,</p>
-                            <p><span>03</span>&nbsp;&nbsp;course: <em>"Information Technology"</em>,</p>
-                            <p><span>04</span>&nbsp;&nbsp;passion: <em>"Building solutions"</em></p>
-                            <p><span>05</span>};</p>
-                            <p><span>06</span></p>
-                            <p><span>07</span><b>build</b>(student); <i class="cursor"></i></p>
-                        </div>
-                    </div>
-                    <div class="floating-chip chip-one">HTML <b>•</b> CSS</div>
-                    <div class="floating-chip chip-two">JavaScript</div>
-                    <div class="floating-chip chip-three">Java</div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section about" id="about">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow"><span></span> About me</p>
-                    <h2>Curious by nature.<br><em>Focused by practice.</em></h2>
-                </div>
-                <div class="about-grid">
-                    <div class="about-copy">
-                        <p>I am an Information Technology student building a strong foundation through hands-on projects. My work explores responsive websites, browser interactions, arrays, APIs, and object-oriented Java applications.</p>
-                        <p>I value clean structure, understandable logic, and interfaces that feel useful rather than complicated.</p>
-                        <a class="text-link" href="#skills">View my skills <span>→</span></a>
-                    </div>
-                    <div class="about-stats">
-                        <article><span>01</span><h3>Frontend Development</h3><p>Semantic HTML, modern CSS, and interactive JavaScript.</p></article>
-                        <article><span>02</span><h3>Java Programming</h3><p>Object-oriented concepts, queues, and desktop applications.</p></article>
-                        <article><span>03</span><h3>Problem Solving</h3><p>Turning requirements into practical, maintainable solutions.</p></article>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section activities" id="activities">
-            <div class="container">
-                <div class="section-heading split-heading">
-                    <div>
-                        <p class="eyebrow"><span></span> Selected work</p>
-                        <h2>Activities &amp; <em>projects</em></h2>
-                    </div>
-                    <p>Thirteen learning milestones, integrated into one portfolio.</p>
-                </div>
-                <div class="filter-bar" aria-label="Filter projects">
-                    <button class="filter active" data-filter="all">All</button>
-                    <button class="filter" data-filter="html">HTML / CSS</button>
-                    <button class="filter" data-filter="javascript">JavaScript</button>
-                    <button class="filter" data-filter="java">Java</button>
-                </div>
-                <div class="project-grid" id="project-grid"></div>
-            </div>
-        </section>
-
-        <section class="section skills" id="skills">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow"><span></span> Skills</p>
-                    <h2>The tools behind <em>the work</em></h2>
-                </div>
-                <div class="skills-grid">
-                    <article><span class="skill-icon">&lt;/&gt;</span><h3>HTML</h3><p>Structure &amp; semantics</p></article>
-                    <article><span class="skill-icon">#</span><h3>CSS</h3><p>Layouts &amp; responsive design</p></article>
-                    <article><span class="skill-icon">JS</span><h3>JavaScript</h3><p>DOM &amp; interactions</p></article>
-                    <article><span class="skill-icon">Ja</span><h3>Java</h3><p>OOP &amp; applications</p></article>
-                    <article><span class="skill-icon">{ }</span><h3>APIs</h3><p>Data integration</p></article>
-                    <article><span class="skill-icon">⌘</span><h3>VS Code</h3><p>Development workflow</p></article>
-                    <article><span class="skill-icon">⌥</span><h3>GitHub</h3><p>Version control</p></article>
-                    <article><span class="skill-icon">◇</span><h3>NetBeans</h3><p>Java development</p></article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section contact" id="contact">
-            <div class="container contact-grid">
-                <div>
-                    <p class="eyebrow"><span></span> Contact</p>
-                    <h2>Let’s build something <em>meaningful.</em></h2>
-                </div>
-                <div class="contact-actions">
-                    <p>Interested in my work or available for a student collaboration?</p>
-                    <div>
-                        <a class="button button-primary" href="mailto:raineir.ellevera@example.com">Send an email <span>↗</span></a>
-                        <a class="button button-dark" href="https://github.com/RaineirEllevera006" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container footer-inner"><p>© 2026 Raineir S. Ellevera</p><a href="#top">Back to top ↑</a></div>
-    </footer>
-
-    <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-        <div class="modal-backdrop" data-close-modal></div>
-        <div class="modal-panel">
-            <header class="modal-header">
-                <div><p id="modal-kicker"></p><h2 id="modal-title"></h2></div>
-                <button class="modal-close" type="button" data-close-modal aria-label="Close project">×</button>
-            </header>
-            <div class="modal-meta" id="modal-meta"></div>
-            <div class="modal-body" id="modal-body"></div>
+  <main>
+    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> I KNOW WHAT'S WRONG WITH IT, IT AIN'T GOT NO GAS IN IT</p>
+        <h1 id="hero-title">Curiosity in.<br><span>Ideas in motion.</span></h1>
+        <p class="hero-intro">I'm <strong>Raineir S. Ellevera</strong> - an IT student learning to HOPEfully turn ideas into useful, thoughtful digital experiences.</p>
+        <p class="hero-detail">I hate programming, but I love eating the barriers at Nordschleife.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#work">Explore my activities <span aria-hidden="true">&darr;</span></a>
+          <a class="text-link hero-link" href="#about">A little about me <span aria-hidden="true">+</span></a>
         </div>
-    </div>
+        <div class="hero-meta">
+          <span>MADE IN GERMANY </span>
+          <span>13 ACTIVITIES, ONE PORTFOLIO</span>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="projects/images/bmwm3.jpg" alt="Black BMW M3 E46, Raineir's favorite generation">
+        <div class="image-caption">
+          <span>THE ONE THAT STARTED IT</span>
+          <strong>BMW M3 E46 GTR</strong>
+          <span>24 HOURS OF NURBURGRING / HANS-JOACHIM STUCK</span>
+        </div>
+        <span class="image-index" aria-hidden="true">01 / 13</span>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="intro-strip section-wrap" aria-label="A little more about Raineir">
+      <span class="strip-label">A FEW THINGS THAT DRIVE ME</span>
+      <p> ANnythings that doesn't relate to programming<span>/</span> Drawing<span>/</span> Endurance racing <span>/</span> P1</p>
+    </section>
+
+    <section class="about section-wrap section-space" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">01 / THE PERSON BEHIND THE WHEEL</p>
+        <h2 id="about-title">Can't program?<br><span>Git Gud.</span></h2>
+      </div>
+      <div class="about-content">
+        <p class="about-lead">I’m a second year IT student exploring how technology can solve problems and bring ideas to life, though I've been very bad at it.</p>
+        <p>My coursework has taken me from the building blocks of HTML to interactive JavaScript, APIs, and mapping. I like seeing a concept become something people can actually use - then finding the next thing to learn.</p>
+        <p>When I step away from the screen, you’ll find me drawing in graphite or charcoal, or following endurance racing. The BMW M3 E46 GTR driven by Hans-Joachim Stuck at the 24 Hours of Nürburgring is a particular favorite.</p>
+        <a class="text-link" href="#contact">Let's connect <span aria-hidden="true">+</span></a>
+      </div>
+    </section>
+
+    <section class="work section-space" id="work" aria-labelledby="work-title">
+      <div class="section-wrap">
+        <div class="work-heading">
+          <div class="section-heading">
+            <p class="eyebrow">02 / A COLLECTION OF COURSEWORK</p>
+            <h2 id="work-title">Thirteen steps.<br><span>One learning curve.</span></h2>
+          </div>
+          <p class="work-summary">From first-page HTML to an interactive location map, these activities capture what I’ve been exploring and building along the way.</p>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filter activities">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All activities <span>13</span></button>
+          <button class="filter-button" type="button" data-filter="html" aria-pressed="false">HTML &amp; CSS</button>
+          <button class="filter-button" type="button" data-filter="javascript" aria-pressed="false">JavaScript</button>
+          <button class="filter-button" type="button" data-filter="interactive" aria-pressed="false">Interactive</button>
+        </div>
+        <p class="sr-only" id="filter-status" aria-live="polite">Showing all 13 activities</p>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="html" data-number="01">
+            <div class="project-art art-profile" aria-hidden="true">
+              <span class="art-label">A FIRST INTRODUCTION</span><strong>Raineir<br>S. Ellevera</strong><span class="art-foot">HELLO, WORLD.</span>
+            </div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 01</span><span>HTML</span></div><h3>My first webpage</h3><p>A simple personal introduction built with the fundamentals of HTML.</p><div class="tag-list"><span>HTML</span><span>Foundations</span></div><a class="project-link" href="projects/activity1.html" data-title="My first webpage">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="html" data-number="02">
+            <div class="project-art art-lists" aria-hidden="true"><span class="art-label">A LITTLE LIST OF</span><strong>Favorite things</strong><span class="art-list-line">01 &nbsp; Things I love</span><span class="art-list-line">02 &nbsp; Places to go</span><span class="art-foot">ORDERED / UNORDERED</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 02</span><span>HTML</span></div><h3>Favorites &amp; bucket list</h3><p>Ordered and unordered lists bring favorite things and future plans onto the page.</p><div class="tag-list"><span>HTML</span><span>Lists</span></div><a class="project-link" href="projects/activity2.html" data-title="Favorites & bucket list">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="html" data-number="03">
+            <div class="project-art art-gallery"><img src="projects/images/bmwm3e46.png" alt="" loading="lazy"><span class="art-label">AN IMAGE GALLERY</span><span class="art-foot">CARS / ART / AVIATION</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 03</span><span>HTML</span></div><h3>Things I’m into</h3><p>A personal image gallery featuring cars, characters, and aircraft from the original project.</p><div class="tag-list"><span>HTML</span><span>Images</span></div><a class="project-link" href="projects/activity3.html" data-title="Things I'm into">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="html" data-number="04">
+            <div class="project-art art-layout" aria-hidden="true"><span class="art-label">A SMALL WEBSITE</span><strong>Good things,<br>in good order.</strong><span class="art-foot">HOME &nbsp; ABOUT &nbsp; PRODUCTS &nbsp; CONTACT</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 04</span><span>HTML / CSS</span></div><h3>A linked page layout</h3><p>A small multi-page layout with home, about, products, and contact pages.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>Navigation</span></div><a class="project-link" href="projects/activity4/preview.html" data-title="A linked page layout">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="javascript interactive" data-number="05">
+            <div class="project-art art-alert" aria-hidden="true"><span class="art-label">A FIRST INTERACTION</span><div class="mini-alert"><span>!</span><strong>Hey, you clicked.</strong><small>JavaScript says hello.</small></div><span class="art-foot">ALERT / ACTION</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 05</span><span>JAVASCRIPT</span></div><h3>A little pop of JavaScript</h3><p>A button triggers a browser alert - a first look at responding to user actions.</p><div class="tag-list"><span>HTML</span><span>JavaScript</span><span>Events</span></div><a class="project-link" href="projects/activity5.html" data-title="A little pop of JavaScript">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="javascript interactive" data-number="06">
+            <div class="project-art art-prompt" aria-hidden="true"><span class="art-label">A CONVERSATION WITH THE PAGE</span><div class="mini-input"><span>Your name</span><strong>Raineir Ellevera</strong></div><span class="art-foot">PROMPT / RESPONSE</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 06</span><span>JAVASCRIPT</span></div><h3>Prompt &amp; response</h3><p>Collects a name with a prompt, then responds on the page with a greeting.</p><div class="tag-list"><span>HTML</span><span>JavaScript</span><span>Prompts</span></div><a class="project-link" href="projects/activity6.html" data-title="Prompt & response">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="javascript interactive" data-number="07">
+            <div class="project-art art-calculator" aria-hidden="true"><span class="art-label">NUMBERS IN, ANSWERS OUT</span><div class="mini-calc"><span>12 &nbsp; + &nbsp; 08</span><strong>= 20</strong><small>+ &nbsp; - &nbsp; x &nbsp; / &nbsp; %</small></div><span class="art-foot">A TWO-NUMBER CALCULATOR</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 07</span><span>JAVASCRIPT</span></div><h3>Everyday arithmetic</h3><p>Enter two numbers to calculate a sum, difference, product, quotient, and remainder.</p><div class="tag-list"><span>HTML</span><span>JavaScript</span><span>Forms</span></div><a class="project-link" href="projects/activity7/activity7.html" data-title="Everyday arithmetic">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="javascript interactive" data-number="08">
+            <div class="project-art art-loops" aria-hidden="true"><span class="art-label">SAME TASK. THREE WAYS.</span><strong>for&nbsp; / &nbsp;while&nbsp; / &nbsp;do while</strong><span class="art-list-line">01 &nbsp; Keep going</span><span class="art-list-line">02 &nbsp; Keep going</span><span class="art-foot">LEARNING LOOPS</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 08</span><span>JAVASCRIPT</span></div><h3>Loops in action</h3><p>Try for, while, and do-while loops to repeat a chosen message.</p><div class="tag-list"><span>HTML</span><span>JavaScript</span><span>Loops</span></div><a class="project-link" href="projects/activity8/activity8.html" data-title="Loops in action">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="javascript interactive" data-number="09">
+            <div class="project-art art-random" aria-hidden="true"><span class="art-label">A NUMBER, JUST FOR FUN</span><strong>07 <span>/</span> 42 <span>/</span> 91</strong><span class="art-foot">RANDOM INTEGER / 1-100</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 09</span><span>JAVASCRIPT</span></div><h3>Roll a random number</h3><p>Generate a random number from 1 to 100 and try again whenever you like.</p><div class="tag-list"><span>HTML</span><span>JavaScript</span><span>Random</span></div><a class="project-link" href="projects/activity9/activity9.html" data-title="Roll a random number">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="javascript interactive" data-number="10">
+            <div class="project-art art-events" aria-hidden="true"><span class="art-label">MOVE THE POINTER</span><div class="event-orbit"><span>enter</span><span>over</span><span>move</span></div><span class="art-foot">MOUSE EVENTS / DOM</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 10</span><span>JAVASCRIPT</span></div><h3>Mouse &amp; DOM events</h3><p>Compare mousemove, mouseenter, and mouseover by interacting with the page.</p><div class="tag-list"><span>HTML</span><span>JavaScript</span><span>DOM Events</span></div><a class="project-link" href="projects/activity10/activity10.html" data-title="Mouse & DOM events">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="javascript interactive" data-number="11">
+            <div class="project-art art-picker" aria-hidden="true"><span class="art-label">AND THE NAME IS...</span><div class="name-ticket"><span>YOUR RANDOM PICK</span><strong>?</strong></div><span class="art-foot">A RANDOM NAME PICKER</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 11</span><span>JAVASCRIPT</span></div><h3>Random name picker</h3><p>Pick a name at random from a list you provide, or clear the list to start again.</p><div class="tag-list"><span>HTML</span><span>JavaScript</span><span>Arrays</span></div><a class="project-link" href="projects/activity11/activity11.html" data-title="Random name picker">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="javascript interactive" data-number="12">
+            <div class="project-art art-api" aria-hidden="true"><span class="art-label">A WINDOW INTO AN API</span><div class="api-row"><span>01</span><strong>People, brought in live</strong><span>+</span></div><div class="api-row"><span>02</span><strong>Data becomes a directory</strong><span>+</span></div><span class="art-foot">FETCH / JSON / USER DIRECTORY</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 12</span><span>JAVASCRIPT / API</span></div><h3>A live user directory</h3><p>Fetches user records from an API and presents the returned details as a directory.</p><div class="tag-list"><span>JavaScript</span><span>Fetch API</span><span>JSON</span></div><a class="project-link" href="projects/activity12/index.html" data-title="A live user directory">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+          <article class="project-card" data-category="javascript interactive" data-number="13">
+            <div class="project-art art-map" aria-hidden="true"><span class="art-label">PLACES, CONNECTED</span><div class="map-pin pin-one"></div><div class="map-pin pin-two"></div><div class="map-pin pin-three"></div><span class="art-foot">LEAFLET / SEARCH / MAP MARKERS</span></div>
+            <div class="card-content"><div class="card-kicker"><span>ACTIVITY 13</span><span>JAVASCRIPT / LEAFLET</span></div><h3>An interactive location map</h3><p>Explore pinned places with Leaflet, location search, map controls, and marker details.</p><div class="tag-list"><span>JavaScript</span><span>Leaflet</span><span>Maps</span></div><a class="project-link" href="projects/activity13/index.html" data-title="An interactive location map">View activity <span aria-hidden="true">-&gt;</span></a></div>
+          </article>
+        </div>
+        <p class="project-note"><span class="status-dot"></span> Each preview opens the original activity files - kept together, just as they were built.</p>
+      </div>
+    </section>
+
+    <section class="skills section-wrap section-space" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <p class="eyebrow">03 / TOOLS &amp; TECHNOLOGIES</p>
+        <h2 id="skills-title">The toolkit is<br><span>still growing.</span></h2>
+      </div>
+      <div class="skills-content">
+        <p class="skills-intro">A practical mix of fundamentals and tools explored through coursework and personal interests.</p>
+        <div class="skill-group"><span class="skill-label">LANGUAGES</span><div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Java</span></div></div>
+        <div class="skill-group"><span class="skill-label">WEB &amp; DATA</span><div class="skill-list"><span>DOM</span><span>Fetch API</span><span>JSON</span><span>Leaflet</span></div></div>
+        <div class="skill-group"><span class="skill-label">INTERESTS</span><div class="skill-list"><span>UI &amp; Layout</span><span>Problem solving</span><span>Graphite &amp; charcoal</span><span>Endurance racing</span></div></div>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-top"><p class="eyebrow">04 / CONTACT</p><span class="contact-availability"><span class="status-dot"></span> OPEN TO CONNECT</span></div>
+      <div class="contact-body">
+        <h2 id="contact-title">Have something<br>in mind? <span>Say hello.</span></h2>
+        <div class="contact-links">
+          <a href="https://github.com/RaineirEllevera006" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><strong>RaineirEllevera006</strong><span class="contact-arrow" aria-hidden="true">-&gt;</span></a>
+          <a href="https://www.instagram.com/krau_tz/" target="_blank" rel="noopener noreferrer"><span>INSTAGRAM</span><strong>@krau_tz</strong><span class="contact-arrow" aria-hidden="true">-&gt;</span></a>
+        </div>
+      </div>
+      <footer class="site-footer"><a class="wordmark footer-mark" href="#home"><span class="wordmark-mark">R</span><span>RAINEIR ELLEVERA</span></a><span>BUILT WITH CURIOSITY &amp; A LITTLE PATIENCE.</span><a href="#home">BACK TO TOP &uarr;</a></footer>
+    </section>
+  </main>
+
+  <dialog class="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top">
+      <div><p class="eyebrow">ORIGINAL ACTIVITY PREVIEW</p><h2 id="dialog-title">Project preview</h2></div>
+      <button class="dialog-close" type="button" aria-label="Close project preview">Close <span aria-hidden="true">X</span></button>
+    </div>
+    <div class="dialog-frame"><iframe title="Original activity preview" loading="lazy"></iframe></div>
+    <div class="dialog-bottom"><span>Running from the original project files in this portfolio.</span><a href="#" target="_blank" rel="noopener noreferrer">Open activity in a new tab <span aria-hidden="true">-&gt;</span></a></div>
+  </dialog>
 </body>
 </html>
